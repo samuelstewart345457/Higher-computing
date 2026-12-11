@@ -1,3 +1,8 @@
+targetAnimal = getTarget()
+animals= getCircusAnimalsList()
+occurrences = countOccurrences(targetAnimal, animals)
+printOccurrences(occurrences)
+
 # 805Task4.py
 # Standard Algorithms - Linear Search & Counting Occurrences
 
@@ -18,7 +23,11 @@ def countOccurrences(targetAnimal, animals):
   #for i in range(len.....):
   #  if animals[i] == ......:
   # FINISH OFF THIS CODE
-
+  for i in range(len(animals)):
+    if animals[i] == targetAnimal:
+      occurrences = occurrences + 1
+  return(occurrences)
+  
 def printOccurrences(occurrences):
   print(occurrences)
 
