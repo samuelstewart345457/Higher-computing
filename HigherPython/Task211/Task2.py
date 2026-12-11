@@ -11,3 +11,4 @@ scores = [4,6,8,5,6,3,5,9,10,2,4,6,3,5]
 displayScoreData(scores)
 scores = [50,51,52,56,59,68]
 displayScoreData(scores)
+
